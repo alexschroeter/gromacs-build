@@ -1,0 +1,7 @@
+*.out
+*.log
+
+gromacs-2025.3-sycl/adaptivecpp-rocm631/
+gromacs-2025.3-sycl/gromacs-sycl-rocm631/
+gromacs-2025.3-sycl/bin/
+gromacs-2025.3-sycl/modulefiles/
